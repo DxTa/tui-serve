@@ -130,13 +130,13 @@ jobs:
         run: echo "VERSION=${{ needs.build-deb.outputs.version }}" >> $GITHUB_OUTPUT
 
       - name: Download .deb artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: tui-serve-${{ steps.version.outputs.VERSION }}-amd64-deb
           path: release-artifacts/
 
       # - name: Download macOS artifact
-      #   uses: actions/download-artifact@v4
+      #   uses: actions/download-artifact@v8
       #   with:
       #     name: tui-serve-${{ steps.version.outputs.VERSION }}-macos-arm64
       #     path: release-artifacts/
